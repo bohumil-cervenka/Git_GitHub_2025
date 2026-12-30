@@ -1,0 +1,1 @@
+sem pujdou prikazy
